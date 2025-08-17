@@ -1,0 +1,12 @@
+# Core dependencies for Adaptive Learning System
+langgraph>=0.6.0
+langchain-google-genai>=2.0.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Optional: For development and testing
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
